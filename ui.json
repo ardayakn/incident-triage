@@ -1,0 +1,6 @@
+{
+  "TITLE": "Olay İnceleme",
+  "DESCRIPTION": "Kimlik doğrulama, veri dışa aktarma ve yetki değişimlerini kanıtlarıyla inceleyin.",
+  "INPUT_HELP": "format alanı audit, journal veya wazuh olabilir. events kayıt listesidir.",
+  "LIMIT": "Tespit eşikleri ve eksik loglar analist değerlendirmesi gerektirir."
+}
